@@ -41,7 +41,7 @@ python --version
 
 ```bash
 git clone https://github.com/eltio-123/Short-Discord-Username-Checker.git
-cd DiscordUsernameChecker
+cd Short-Discord-Username-Checker
 
 # Create virtual environment
 python3 -m venv .venv          # macOS / Linux
