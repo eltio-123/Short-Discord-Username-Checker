@@ -40,7 +40,7 @@ python --version
 ### Setup
 
 ```bash
-git clone https://github.com/Cloudzik1337/DiscordUsernameChecker.git
+git clone https://github.com/eltio-123/Short-Discord-Username-Checker.git
 cd DiscordUsernameChecker
 
 # Create virtual environment
