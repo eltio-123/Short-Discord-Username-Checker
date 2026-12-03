@@ -1,0 +1,9 @@
+{
+  "webhook": "https://discord.com/api/webhooks/1577989642912006246/6Pt77fUM3mwqXAxrVVdMcRgfWiGVz0bfg2CbbvZax6HKMTS5Z-84X_27S-JybswigprM",
+  "webhook_message": "<name>",
+  "webhook_always": true,
+  "timeout": 10,
+  "concurrency": 2000,
+  "remove_proxies": true,
+  "reuse_proxies": true
+}
